@@ -184,6 +184,17 @@ Run one source file at a time because each contains its own `main()` function.
 - Use structs and methods to organize related data and behavior.
 - Apply synchronization to concurrent transaction and order-processing workflows.
 
+## Screenshots 
+
+<img width="1600" height="847" alt="image" src="https://github.com/user-attachments/assets/de8fcf8c-24f1-4da9-bd86-9d266c6e8647" />
+
+<img width="1600" height="849" alt="image" src="https://github.com/user-attachments/assets/b45dea56-8604-4001-82c1-351d5dd91a59" />
+
+<img width="1600" height="855" alt="image" src="https://github.com/user-attachments/assets/f672609e-cbef-4a5f-bc3e-f77fa5c494e0" />
+
+
+
+
 ## Author
 
 **Joice George**  
